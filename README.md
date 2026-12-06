@@ -194,7 +194,7 @@ The browser communicates with typed tRPC procedures for profiles and interview s
 - pnpm 10 or later
 - A modern Chromium, Edge, or Safari browser for full interview features
 - Optional: Supabase/PostgreSQL database
-- Optional: Gemini API key
+- Required: Gemini API key
 - Optional: Google OAuth client
 
 Microphone and camera permissions are required for live interview media. Gemini Live is best supported by a persistent Node host because WebSockets are not available directly through a Vercel serverless function.
