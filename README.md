@@ -42,15 +42,32 @@ The interface is designed to feel calm and intentional: dark and light themes, r
 
 ## Screenshots
 
-<p align="center">
-  <img src="client/public/screenshots/live_interview_active.png" alt="CareerTwin AI live interview" width="48%" />
-  <img src="client/public/screenshots/dashboard_hero.png" alt="CareerTwin AI performance dashboard" width="48%" />
-</p>
-
-<p align="center">
-  <img src="client/public/screenshots/job_radar_dashboard.png" alt="CareerTwin AI Job Radar" width="48%" />
-  <img src="client/public/screenshots/full_report.png" alt="CareerTwin AI interview report" width="48%" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="client/public/screenshots/live_interview_active.png" alt="CareerTwin AI live interview" />
+      <br />
+      <strong>Live AI Interview</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="client/public/screenshots/dashboard_hero.png" alt="CareerTwin AI performance dashboard" />
+      <br />
+      <strong>Performance Dashboard</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="client/public/screenshots/job_radar_dashboard.png" alt="CareerTwin AI Job Radar" />
+      <br />
+      <strong>Job Radar</strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="client/public/screenshots/single_report.png" alt="CareerTwin AI interview report" />
+      <br />
+      <strong>Interview Report</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
